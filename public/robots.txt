@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://onvilaltd.co.uk/sitemap.xml
