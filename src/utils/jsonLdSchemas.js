@@ -28,7 +28,7 @@ export function getWebSiteSchema() {
 export function getLocalBusinessSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'HouseCleaning',
+    '@type': 'ProfessionalService',
     '@id': `${siteConfig.url}/#organization`,
     name: siteConfig.fullName,
     url: siteConfig.url,
@@ -61,6 +61,8 @@ export function getLocalBusinessSchema() {
       { '@type': 'Country', name: 'United Kingdom' },
     ],
     serviceType: [
+      'Security Services',
+      'K9 Security',
       'Commercial Cleaning',
       'End-of-Tenancy Cleaning',
       'Deep Cleaning',

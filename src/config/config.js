@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: 'Onvila Ltd',
   fullName: 'Onvila Ltd',
-  title: 'Professional Cleaning Services — Ilford, Essex',
+  title: 'Professional Security & Cleaning Services — Ilford, Essex',
   description:
-    'Onvila Ltd delivers expert commercial cleaning, end-of-tenancy, deep cleaning, and post-construction cleaning across Ilford, Essex, and East London.',
+    'Onvila Ltd delivers expert security services, K9 support, commercial cleaning, end-of-tenancy, deep cleaning, and post-construction cleaning across Ilford, Essex, and East London.',
   url: 'https://onvilaltd.co.uk',
   email: 'alvarezbeatriuvila@gmail.com',
   phone: '07940773134',

@@ -8,6 +8,7 @@ export const NAV_LINKS = [
 
 // Used in Footer column 1 — anchor links to sections on /services
 export const SERVICE_LINKS = [
+  { label: 'Security Services & K9', href: '/services#security' },
   { label: 'Commercial & Office Cleaning', href: '/services#commercial' },
   { label: 'End-of-Tenancy Cleaning', href: '/services#end-of-tenancy' },
   { label: 'Deep Cleaning', href: '/services#deep-clean' },
@@ -15,6 +16,15 @@ export const SERVICE_LINKS = [
 ];
 
 export const SERVICES = [
+  {
+    id: 'security',
+    title: 'Security Services & K9',
+    description:
+      'Professional manned guarding, mobile patrols, event security, and K9 security support for commercial sites, private premises, and high-risk locations across Ilford, Essex, and East London.',
+    href: '/services#security',
+    image: '/images/service-security.jpg',
+    sicCode: '80100',
+  },
   {
     id: 'commercial',
     title: 'Commercial & Office Cleaning',
@@ -50,6 +60,12 @@ export const SERVICES = [
 ];
 
 export const SERVICE_FEATURES = {
+  security: [
+    'Manned guarding for sites, offices, and private premises',
+    'K9 security support for deterrence and rapid response',
+    'Visible patrol presence for events and high-risk locations',
+    'Professional, reliable coverage tailored to your schedule',
+  ],
   commercial: ['Daily, weekly, or monthly contract schedules', 'Flexible around your opening hours', 'Eco-friendly, non-toxic cleaning products', 'DBS-checked, fully insured operatives'],
   'end-of-tenancy': ['Full property clean to landlord/agent standard', 'Appliances, bathrooms, windows all included', 'Available at short notice', 'Letting agent and landlord approved'],
   'deep-clean': ['Full top-to-bottom intensive clean', 'Grout, tiles, oven, and appliances deep cleaned', 'Carpets, upholstery, and hard floors treated', 'Ideal for pre-market, post-event, or periodic hygiene'],
@@ -95,7 +111,20 @@ export const FAQ_CATEGORIES = [
       },
       {
         q: 'How do I get a quote?',
-        a: "Click any 'Get a Quote' button, describe your cleaning requirement and property, and we respond within 24 hours.",
+        a: "Click any 'Get a Quote' button, describe your cleaning or security requirement, and we respond within 24 hours.",
+      },
+    ],
+  },
+  {
+    category: 'Security Services',
+    items: [
+      {
+        q: 'Do you provide K9 security services?',
+        a: 'Yes. We can arrange security services with K9 support for sites, premises, and situations that require a stronger visible deterrent.',
+      },
+      {
+        q: 'What types of security work do you cover?',
+        a: 'We offer manned guarding, patrol-based support, and K9 security services for commercial premises, private property, and events across Ilford, Essex, and East London.',
       },
     ],
   },
@@ -151,6 +180,7 @@ export const CONTACT_INFO = {
 };
 
 export const FOOTER_COL_1 = [
+  { label: 'Security Services & K9', href: '/services#security' },
   { label: 'Commercial & Office Cleaning', href: '/services#commercial' },
   { label: 'End-of-Tenancy Cleaning', href: '/services#end-of-tenancy' },
   { label: 'Deep Cleaning', href: '/services#deep-clean' },
@@ -164,9 +194,13 @@ export const FOOTER_COL_2 = [
   { label: 'Privacy Policy', href: '/privacy-policy' },
 ];
 
-export const SIC_CODES = [{ code: '81210', label: 'General cleaning of buildings' }];
+export const SIC_CODES = [
+  { code: '80100', label: 'Private security activities' },
+  { code: '81210', label: 'General cleaning of buildings' },
+];
 
 export const FORM_SERVICE_OPTIONS = [
+  { value: 'Security Services & K9', label: 'Security Services & K9' },
   { value: 'Commercial & Office Cleaning', label: 'Commercial & Office Cleaning' },
   { value: 'End-of-Tenancy Cleaning', label: 'End-of-Tenancy Cleaning' },
   { value: 'Deep Cleaning', label: 'Deep Cleaning' },

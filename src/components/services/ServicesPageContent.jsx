@@ -20,8 +20,8 @@ export default function ServicesPageContent() {
     <div className="bg-brand-bg text-brand-text">
       <PageHero
         eyebrow="Services"
-        title="Our Cleaning Services"
-        description="Four specialist cleaning services across Essex and East London"
+        title="Our Security & Cleaning Services"
+        description="Security, K9 support, and specialist cleaning services across Essex and East London"
         image="/images/hero.jpg"
       />
 
@@ -51,10 +51,10 @@ export default function ServicesPageContent() {
         <Container>
           <div className="max-w-2xl mx-auto text-center">
             <h2 className="font-display font-extrabold text-brand-primary text-2xl md:text-3xl mb-4">
-              Need a cleaning quote?
+              Need a security or cleaning quote?
             </h2>
             <p className="font-body text-brand-text-body text-sm sm:text-base mb-7">
-              Tell us about your property and cleaning requirements — we respond within 24 hours.
+              Tell us about your security, K9, or cleaning requirements — we respond within 24 hours.
             </p>
             <button
               onClick={openQuoteModal}

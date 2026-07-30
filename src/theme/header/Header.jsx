@@ -38,10 +38,10 @@ export default function Header() {
   return (
     <header
       className={[
-        'fixed top-0 left-0 right-0 z-[100] transition-all duration-300',
+        'fixed top-0 left-0 right-0 z-100 transition-all duration-300',
         scrolled
           ? 'bg-white shadow-sm border-b border-brand-primary/10'
-          : 'bg-brand-bg-dark/55 backdrop-blur-md border-b border-white/10',
+          : 'bg-white/90 backdrop-blur-md border-b border-brand-primary/10',
       ].join(' ')}
     >
       <div className="max-w-[80rem] mx-auto flex h-16 sm:h-18 items-center px-4 sm:px-6 lg:px-8 gap-4">
@@ -57,7 +57,7 @@ export default function Header() {
               alt={`${siteConfig.name} Logo`}
               fill
               className="object-contain object-left"
-              style={{ filter: scrolled ? 'none' : 'brightness(0) invert(1)' }}
+              style={{ filter: 'none' }}
               priority
             />
           </div>
@@ -78,7 +78,7 @@ export default function Header() {
                       : 'text-brand-text hover:text-brand-accent'
                     : active
                       ? 'text-brand-accent'
-                      : 'text-white/85 hover:text-white',
+                      : 'text-brand-text hover:text-brand-accent',
                 ].join(' ')}
               >
                 {link.label}
@@ -93,7 +93,7 @@ export default function Header() {
             'hidden lg:inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-body font-semibold transition-all cursor-pointer',
             scrolled
               ? 'bg-brand-accent text-white hover:bg-brand-secondary'
-              : 'bg-white text-brand-accent hover:bg-brand-accent hover:text-white',
+              : 'bg-brand-accent text-white hover:bg-brand-secondary',
           ].join(' ')}
         >
           Get a Quote <ArrowRight size={14} />
@@ -104,7 +104,7 @@ export default function Header() {
             href={`tel:${siteConfig.phone}`}
             className={[
               'flex items-center justify-center w-9 h-9 rounded-lg transition-colors',
-              scrolled ? 'bg-brand-primary/10 text-brand-primary' : 'bg-white/10 text-white',
+              scrolled ? 'bg-brand-primary/10 text-brand-primary' : 'bg-brand-primary/10 text-brand-primary',
             ].join(' ')}
             aria-label="Call us"
           >
@@ -114,7 +114,7 @@ export default function Header() {
             onClick={() => setMenuOpen(true)}
             className={[
               'flex items-center gap-1.5 h-9 px-3 rounded-lg text-sm font-semibold transition-colors',
-              scrolled ? 'bg-brand-accent text-white' : 'bg-white/15 text-white',
+              scrolled ? 'bg-brand-accent text-white' : 'bg-brand-accent text-white',
             ].join(' ')}
             aria-label="Open menu"
           >
@@ -126,7 +126,7 @@ export default function Header() {
 
       <div
         className={[
-          'lg:hidden fixed inset-0 z-[100] transition-all duration-300',
+          'lg:hidden fixed inset-0 z-100 transition-all duration-300',
           menuOpen ? 'visible opacity-100' : 'invisible opacity-0 pointer-events-none',
         ].join(' ')}
         aria-hidden={!menuOpen}

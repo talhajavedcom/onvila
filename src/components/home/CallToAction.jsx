@@ -18,11 +18,11 @@ export default function CallToAction() {
             <Sparkles size={24} />
           </div>
           <h2 className="font-display font-extrabold text-brand-primary text-3xl md:text-4xl mb-4">
-            Ready for a spotless space?
+            Ready for trusted security and spotless spaces?
           </h2>
           <p className="font-body text-brand-text-body text-sm sm:text-base leading-relaxed mb-8">
-            Request a no-obligation quote for commercial, end-of-tenancy, deep, or post-construction
-            cleaning. We respond within 24 hours.
+            Request a no-obligation quote for security, K9 support, commercial, end-of-tenancy,
+            deep, or post-construction services. We respond within 24 hours.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <button

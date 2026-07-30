@@ -26,7 +26,7 @@ export default function DetailedServices() {
             <Container>
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-14 items-center">
                 <div className={imageRight ? 'order-2' : 'order-2 lg:order-1'}>
-                  <div className="relative rounded-2xl overflow-hidden aspect-[4/3] shadow-xl border border-brand-primary/8">
+                  <div className="relative rounded-2xl overflow-hidden aspect-4/3 shadow-xl border border-brand-primary/8">
                     <Image
                       src={service.image}
                       alt={service.title}
@@ -39,7 +39,7 @@ export default function DetailedServices() {
 
                 <div className={imageRight ? 'order-1' : 'order-1 lg:order-2'}>
                   <span className="text-brand-accent font-body font-bold text-xs uppercase tracking-widest mb-3 block">
-                    SIC 81210 · Cleaning Service
+                    {`SIC ${service.sicCode} · ${service.id === 'security' ? 'Security Service' : 'Cleaning Service'}`}
                   </span>
                   <h2 className="font-display font-extrabold text-brand-primary text-2xl sm:text-3xl md:text-4xl leading-tight mb-4">
                     {service.title}

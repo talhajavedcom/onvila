@@ -46,7 +46,7 @@ export default function ContactContent() {
       <PageHero
         eyebrow="Contact"
         title="Contact Us"
-        description="Get in touch with our Ilford team. Whether you need commercial cleaning, end-of-tenancy, deep cleaning, or post-construction cleaning, we respond within 24 hours."
+        description="Get in touch with our Ilford team. Whether you need security, K9 support, commercial cleaning, end-of-tenancy, deep cleaning, or post-construction services, we respond within 24 hours."
         image="/images/hero.jpg"
       />
 
@@ -141,8 +141,8 @@ export default function ContactContent() {
                     24-Hour Response
                   </h3>
                   <p className="text-white/75 mb-5 font-body text-sm leading-relaxed">
-                    Every cleaning enquiry receives a tailored response from our Ilford team within
-                    one working day.
+                    Every security or cleaning enquiry receives a tailored response from our Ilford
+                    team within one working day.
                   </p>
                   <a
                     href={`tel:${CONTACT_INFO.phone}`}
@@ -177,7 +177,7 @@ export default function ContactContent() {
                 Request a Quote
               </h2>
               <p className="text-brand-text-body font-body text-sm mb-8 leading-relaxed">
-                Provide details about your cleaning requirements and property, and our team will get
+                Provide details about your security or cleaning requirements, and our team will get
                 back to you with a tailored proposal and pricing.
               </p>
 
