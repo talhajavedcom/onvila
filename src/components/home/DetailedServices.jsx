@@ -39,7 +39,7 @@ export default function DetailedServices() {
 
                 <div className={imageRight ? 'order-1' : 'order-1 lg:order-2'}>
                   <span className="text-brand-accent font-body font-bold text-xs uppercase tracking-widest mb-3 block">
-                    {`SIC ${service.sicCode} · ${service.id === 'security' ? 'Security Service' : 'Cleaning Service'}`}
+                    {service.id === 'security' ? 'Security Service' : 'Cleaning Service'}
                   </span>
                   <h2 className="font-display font-extrabold text-brand-primary text-2xl sm:text-3xl md:text-4xl leading-tight mb-4">
                     {service.title}

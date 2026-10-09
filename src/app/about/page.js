@@ -11,7 +11,7 @@ import { getBreadcrumbSchema } from '@/utils/jsonLdSchemas';
 export const metadata = pageMetadata({
   title: 'About Onvila Ltd',
   description:
-    'About Onvila Ltd — professional cleaning company based in Ilford IG3, serving Essex and East London with eco-friendly, DBS-checked cleaning services.',
+    'About Onvila Ltd professional cleaning company based in Ilford IG3, serving Essex and East London with eco-friendly, DBS-checked cleaning services.',
   path: '/about',
   ogImage: '/images/service-commercial.jpg',
 });
@@ -19,7 +19,7 @@ export const metadata = pageMetadata({
 const values = [
   {
     title: 'Reliability',
-    desc: 'We show up on time, every time, and deliver cleaning standards you can count on — no shortcuts.',
+    desc: 'We show up on time, every time, and deliver cleaning standards you can count on no shortcuts.',
     icon: Handshake,
   },
   {
@@ -52,7 +52,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About Us"
         title="About Onvila Ltd"
-        description="Professional cleaning company based in Ilford IG3 — eco-friendly, DBS-checked, and serving Essex and East London."
+        description="Professional cleaning company based in Ilford IG3 eco-friendly, DBS-checked, and serving Essex and East London."
         image="/images/hero.jpg"
       />
 
@@ -76,11 +76,11 @@ export default function AboutPage() {
             <p className="font-body text-brand-text-body text-base md:text-lg leading-relaxed mb-6">
               Onvila Ltd is a female-led cleaning company based in Ilford IG3. We specialise in
               commercial and office cleaning, end-of-tenancy cleans, deep cleaning, and
-              post-construction cleaning across Essex and East London (SIC 81210).
+              post-construction cleaning across Essex and East London.
             </p>
             <p className="font-body text-brand-text-body text-base md:text-lg leading-relaxed mb-10">
               Every operative is DBS-checked and fully insured. We use eco-friendly products, work
-              around your schedule, and treat every property with care — whether it is an office in
+              around your schedule, and treat every property with care whether it is an office in
               Barking or a newly built flat in Goodmayes.
             </p>
 

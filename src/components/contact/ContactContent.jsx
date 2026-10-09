@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Mail, Phone, MapPin, Send, Clock } from 'lucide-react';
+import { Mail, /* Phone, */ MapPin, Send, Clock } from 'lucide-react';
 import Container from '@/shared/Container';
 import PageHero from '@/components/shared/PageHero';
 import { siteConfig } from '@/config/config';
@@ -61,7 +61,7 @@ export default function ContactContent() {
                 </h2>
 
                 <div className="space-y-6">
-                  {/* Phone */}
+                  {/* Phone info temporarily hidden — restore later
                   <div className="flex gap-4">
                     <div className="w-12 h-12 rounded-2xl bg-brand-primary/5 flex items-center justify-center shrink-0 border border-brand-primary/10">
                       <Phone className="text-brand-primary" size={20} />
@@ -78,6 +78,7 @@ export default function ContactContent() {
                       </a>
                     </div>
                   </div>
+                  */}
 
                   {/* Email */}
                   <div className="flex gap-4">
@@ -144,12 +145,14 @@ export default function ContactContent() {
                     Every security or cleaning enquiry receives a tailored response from our Ilford
                     team within one working day.
                   </p>
+                  {/* Call CTA temporarily hidden — restore later
                   <a
                     href={`tel:${CONTACT_INFO.phone}`}
                     className="inline-flex w-full items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-brand-accent text-white font-bold hover:bg-brand-secondary transition-all duration-300 shadow-md text-sm cursor-pointer"
                   >
                     Call {CONTACT_INFO.phone}
                   </a>
+                  */}
                 </div>
               </div>
             </div>

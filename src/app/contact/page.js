@@ -6,7 +6,7 @@ import { getBreadcrumbSchema } from '@/utils/jsonLdSchemas';
 export const metadata = pageMetadata({
   title: 'Contact Onvila Ltd',
   description:
-    'Contact Onvila Ltd in Ilford Essex. Call 07940773134 or email alvarezbeatriuvila@gmail.com for commercial cleaning, end-of-tenancy, and deep clean quotes.',
+    'Contact Onvila Ltd in Ilford Essex. Email alvarezbeatriuvila@gmail.com for commercial cleaning, end-of-tenancy, and deep clean quotes.',
   path: '/contact',
 });
 

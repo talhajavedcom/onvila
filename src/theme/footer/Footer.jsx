@@ -2,10 +2,10 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { Mail, Phone, MapPin, ArrowRight, Clock } from 'lucide-react';
+import { Mail, /* Phone, */ MapPin, ArrowRight, Clock } from 'lucide-react';
 import Container from '@/shared/Container';
 import { siteConfig } from '@/config/config';
-import { FOOTER_COL_1, FOOTER_COL_2, CONTACT_INFO, SIC_CODES } from '@/constants';
+import { FOOTER_COL_1, FOOTER_COL_2, CONTACT_INFO } from '@/constants';
 
 export default function Footer() {
   const openQuoteModal = () => window.dispatchEvent(new Event('open-quote-modal'));
@@ -46,9 +46,6 @@ export default function Footer() {
             <p className="font-body text-sm sm:text-base leading-relaxed text-white/65">
               {siteConfig.description}
             </p>
-            <p className="mt-3 text-xs text-white/30 font-body">
-              SIC {SIC_CODES.map((s) => `${s.code} — ${s.label}`).join(' · ')}
-            </p>
           </div>
 
           <div className="shrink-0 flex flex-col sm:flex-row lg:flex-col gap-3">
@@ -58,12 +55,14 @@ export default function Footer() {
             >
               Get a Free Quote <ArrowRight size={16} />
             </button>
+            {/* Phone CTA temporarily hidden — restore later
             <a
               href={`tel:${CONTACT_INFO.phone}`}
               className="inline-flex items-center justify-center gap-2 border border-white/20 text-white rounded-lg px-6 py-3.5 min-h-12 text-sm font-body font-bold hover:border-brand-accent hover:text-brand-accent transition-colors"
             >
               <Phone size={16} /> {CONTACT_INFO.phone}
             </a>
+            */}
           </div>
         </div>
 
@@ -80,6 +79,7 @@ export default function Footer() {
                 </span>
                 <span className="leading-relaxed text-white/65">{CONTACT_INFO.address}</span>
               </li>
+              {/* Phone contact temporarily hidden — restore later
               <li>
                 <a
                   href={`tel:${CONTACT_INFO.phone}`}
@@ -91,6 +91,7 @@ export default function Footer() {
                   <span className="font-semibold text-white">{CONTACT_INFO.phone}</span>
                 </a>
               </li>
+              */}
               <li>
                 <a
                   href={`mailto:${CONTACT_INFO.email}`}

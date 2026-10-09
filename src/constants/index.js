@@ -23,7 +23,6 @@ export const SERVICES = [
       'Professional manned guarding, mobile patrols, event security, and K9 security support for commercial sites, private premises, and high-risk locations across Ilford, Essex, and East London.',
     href: '/services#security',
     image: '/images/service-security.jpg',
-    sicCode: '80100',
   },
   {
     id: 'commercial',
@@ -31,7 +30,6 @@ export const SERVICES = [
     description: 'Reliable, scheduled cleaning for offices, retail spaces, and commercial buildings across Ilford and Essex — DBS-checked, insured, eco-friendly.',
     href: '/services#commercial',
     image: '/images/service-commercial.jpg',
-    sicCode: '81210',
   },
   {
     id: 'end-of-tenancy',
@@ -39,7 +37,6 @@ export const SERVICES = [
     description: 'Professional end-of-tenancy cleans for landlords, tenants, and letting agents in Ilford and East London — bringing properties back to full standard.',
     href: '/services#end-of-tenancy',
     image: '/images/service-tenancy.jpg',
-    sicCode: '81210',
   },
   {
     id: 'deep-clean',
@@ -47,7 +44,6 @@ export const SERVICES = [
     description: "Intensive top-to-bottom deep cleans for residential and commercial properties — covering every surface standard cleaning doesn't reach.",
     href: '/services#deep-clean',
     image: '/images/service-deep.jpg',
-    sicCode: '81210',
   },
   {
     id: 'post-construction',
@@ -55,7 +51,6 @@ export const SERVICES = [
     description: 'Specialist cleaning after building or renovation works — removing dust, debris, and construction residue so your property is pristine and ready to use.',
     href: '/services#post-construction',
     image: '/images/service-construction.jpg',
-    sicCode: '81210',
   },
 ];
 
@@ -163,7 +158,7 @@ export const FAQ_CATEGORIES = [
     items: [
       {
         q: 'What does post-construction cleaning cover?',
-        a: 'Removing dust, debris, mortar, adhesive, paint, and construction residue from all surfaces, windows, frames, and floors — leaving the property ready to occupy.',
+        a: 'Removing dust, debris, mortar, adhesive, paint, and construction residue from all surfaces, windows, frames, and floors leaving the property ready to occupy.',
       },
       {
         q: 'When should I book a post-construction clean?',
@@ -192,11 +187,6 @@ export const FOOTER_COL_2 = [
   { label: 'FAQs', href: '/faqs' },
   { label: 'Contact', href: '/contact' },
   { label: 'Privacy Policy', href: '/privacy-policy' },
-];
-
-export const SIC_CODES = [
-  { code: '80100', label: 'Private security activities' },
-  { code: '81210', label: 'General cleaning of buildings' },
 ];
 
 export const FORM_SERVICE_OPTIONS = [

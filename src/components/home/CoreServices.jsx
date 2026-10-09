@@ -40,9 +40,6 @@ export default function CoreServices() {
                 <div className="w-12 h-12 rounded-xl bg-brand-accent/10 text-brand-accent flex items-center justify-center mb-5">
                   <Icon size={22} />
                 </div>
-                <span className="text-brand-accent text-[10px] uppercase tracking-widest font-body font-bold mb-2 block">
-                  SIC {service.sicCode}
-                </span>
                 <h3 className="font-display font-bold text-brand-primary text-lg mb-2">
                   {service.title}
                 </h3>

@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Menu, X, ArrowRight, Phone, Mail } from 'lucide-react';
+import { Menu, X, ArrowRight, /* Phone, */ Mail } from 'lucide-react';
 import { NAV_LINKS } from '@/constants';
 import { siteConfig } from '@/config/config';
 
@@ -100,6 +100,7 @@ export default function Header() {
         </button>
 
         <div className="flex lg:hidden items-center gap-2 shrink-0">
+          {/* Mobile call button temporarily hidden — restore later
           <a
             href={`tel:${siteConfig.phone}`}
             className={[
@@ -110,6 +111,7 @@ export default function Header() {
           >
             <Phone size={16} />
           </a>
+          */}
           <button
             onClick={() => setMenuOpen(true)}
             className={[
@@ -188,6 +190,7 @@ export default function Header() {
           </nav>
 
           <div className="shrink-0 px-5 py-5 border-t border-white/10 bg-brand-bg-dark space-y-3">
+            {/* Mobile menu phone temporarily hidden — restore later
             <a
               href={`tel:${siteConfig.phone}`}
               className="flex items-center gap-3 text-white/80 text-sm hover:text-brand-accent transition-colors"
@@ -195,6 +198,7 @@ export default function Header() {
               <Phone size={16} className="text-brand-accent shrink-0" />
               {siteConfig.phone}
             </a>
+            */}
             <a
               href={`mailto:${siteConfig.email}`}
               className="flex items-center gap-3 text-white/80 text-sm hover:text-brand-accent transition-colors break-all"
